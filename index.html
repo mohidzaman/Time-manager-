@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Time Manager Pro</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="https://img.icons8.com/emoji/48/alarm-clock-emoji.png" />
+</head>
+<body>
+  <header>
+    <h1>⏳ Time Manager Pro</h1>
+    <p>Organize, Optimize & Energize Your Day</p>
+  </header>
+
+  <main>
+    <!-- Task Section -->
+    <section class="planner">
+      <h2>🗂️ Tasks</h2>
+      <select id="taskCategory">
+        <option value="Work">Work</option>
+        <option value="Personal">Personal</option>
+        <option value="Urgent">Urgent</option>
+      </select>
+      <input type="text" id="taskInput" placeholder="Add your task..." />
+      <button onclick="addTask()">Add</button>
+      <ul id="taskList"></ul>
+    </section>
+
+    <!-- Pomodoro Timer -->
+    <section class="pomodoro">
+      <h2>⏱️ Pomodoro Timer</h2>
+      <div id="timerDisplay">25:00</div>
+      <button onclick="startPomodoro()">Start</button>
+      <button onclick="resetPomodoro()">Reset</button>
+    </section>
+
+    <!-- Quote Section -->
+    <section class="quote">
+      <h2>💡 Daily Motivation</h2>
+      <p id="quoteText">Loading...</p>
+      <button onclick="loadQuote()">New Quote</button>
+    </section>
+
+    <!-- Theme Toggle -->
+    <section class="theme-toggle">
+      <h2>🎨 Theme</h2>
+      <button onclick="toggleTheme()">Toggle Light/Dark Mode</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>✨ Designed by Mohid Zaman</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
